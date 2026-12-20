@@ -5,6 +5,7 @@ import {
   shuffle,
   state,
 } from "../state.js";
+import { startVerseOrder } from "./verse-order.js";
 
 function ayahText(ayah) {
   return ayah.segments.map(seg => seg.t || seg.b || "").join("");
