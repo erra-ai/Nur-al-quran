@@ -179,6 +179,39 @@ export const ITANI_TEEN_TRANSLATIONS = Object.freeze({
       "Their eyes lowered, covered in shame. That's the Day they've been promised."
     ]
   },
+  "71": {
+    "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
+    "ayahs": [
+      "We sent Noah to his people, saying, \"Warn your people before a painful punishment comes to them.\"",
+      "He said, \"My people, I am clearly here to warn you.",
+      "Worship Allah, respect Him, and obey me.",
+      "He will forgive your sins, and give you more time until a set day. But when Allah's day comes, it can't be delayed — if only you knew.\"",
+      "Noah said, \"My Lord, I called my people night and day.",
+      "But my calling only made them run further away.",
+      "Every time I called them, so You could forgive them, they stuck their fingers in their ears, covered themselves with their clothes, refused stubbornly, and acted very proudly.",
+      "Then I called them openly.",
+      "I spoke to them loudly, and also talked to them quietly, in private.",
+      "I said, 'Ask your Lord to forgive you — He is always ready to forgive.",
+      "He will send down plenty of rain from the sky for you.",
+      "Give you more wealth and children, and provide you with gardens and rivers.",
+      "Why don't you show respect and honor to Allah.",
+      "When He created you in stages?",
+      "Don't you see how Allah created seven heavens, one above the other.",
+      "And placed the moon among them as a gentle light, and the sun as a shining lamp?",
+      "Allah made you grow from the earth like plants.",
+      "Then He will return you into it, and later bring you out again.",
+      "Allah made the earth spread out for you.",
+      "So you can travel along its wide paths.'\"",
+      "Noah said, \"My Lord, they disobeyed me, and they followed those whose wealth and children only increased their loss.",
+      "They made a huge, terrible plan.",
+      "And said, 'Never leave your gods — never leave Wadd, Suwa, Yaghuth, Ya'uq, and Nasr.'",
+      "They have misled many people — so don't let these wrongdoers become anything but more lost.\"",
+      "Because of their sins, they were drowned, and sent into the Fire — they found no one besides Allah to help them.",
+      "Noah said, \"My Lord, don't leave even one disbeliever living on the earth.",
+      "If You leave them, they will mislead Your servants, and only give birth to sinful disbelievers.",
+      "My Lord, forgive me, my parents, everyone who enters my home as a believer, and all believing men and women — and don't let the wrongdoers become anything but completely ruined.\""
+    ]
+  },
   "75": {
     "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
     "ayahs": [
