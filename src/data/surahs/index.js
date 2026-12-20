@@ -37,9 +37,11 @@ import surah036 from "./112-ikhlas.js";
 import surah037 from "./113-falaq.js";
 import surah038 from "./114-nas.js";
 import surah075 from "./075-qiyamah.js";
+import surah068 from "./068-qalam.js";
 
 export const surahs = [
   surah001,
+  surah068,
   surah075,
   surah002,
   surah003,
@@ -52,13 +54,13 @@ export const surahs = [
   surah010,
   surah011,
   surah012,
-  surah013,
   surah014,
   surah015,
   surah016,
   surah017,
   surah018,
   surah019,
+  surah013,
   surah020,
   surah021,
   surah022,
