@@ -124,9 +124,9 @@ export default {
         "checkedAt": "2026-12-20"
       },
       "grammar": {
-        "english": "Perfect (past-tense) verb, 3rd person masculine singular, used here for a sure future event",
+        "english": "Perfect (past-tense) verb, 3rd person masculine singular, used for a sure future event",
         "arabic": "فعل ماضٍ ثالث مذكر (يُستعمل لحدث مستقبل)",
-        "explanation": "خَسَفَ is a past-tense verb (فعل ماض), but here it describes a future event on the Day of Resurrection. Arabic often uses the past form for an event that is certain to happen. The subject is الْقَمَرُ ('the moon'), so the verb is masculine singular: 'the moon loses its light'."
+        "explanation": "خَسَفَ is a past-tense verb (فعل ماض), but here it describes a sure future event on the Day of Resurrection. The subject is الْقَمَرُ ('the moon'), so the verb is masculine singular: 'the moon loses its light'."
       }
     },
     {
@@ -195,7 +195,7 @@ export default {
       "grammar": {
         "english": "Nominative masculine passive participle (form X), predicate of the sentence",
         "arabic": "اسم مفعول (الاستفعال) مرفوع مذكر (خبر)",
-        "explanation": "الْمُسْتَقَرُّ is a passive participle (اسم مفعول) of form X, meaning 'the place where one is made to settle'. The ḍammah on the end shows the nominative case (رفع). It is the predicate (خبر) of the sentence: 'To your Lord, that Day, is the final resting place'."
+        "explanation": "الْمُسْتَقَرُّ is a passive participle (اسم مفعول) of form X: 'the place where one settles'. The ḍammah on the end shows the nominative case (رفع). It is the predicate (خبر) of the sentence."
       }
     },
     {
@@ -310,7 +310,7 @@ export default {
       "grammar": {
         "english": "Nominative feminine active participle (adjective describing وُجُوهٌ)",
         "arabic": "اسم فاعل مرفوع مؤنث (نعت لـ وُجُوهٌ)",
-        "explanation": "بَاسِرَةٌ is an active participle (اسم فاعل) used as an adjective (نعت) for وُجُوهٌ ('faces'), in the same pattern as نَاضِرَةٌ ('radiant') in verse 22. The ḍammah shows the nominative case (رفع). The two words paint a contrast: radiant faces and gloomy faces."
+        "explanation": "بَاسِرَةٌ is an active participle (اسم فاعل) used as an adjective (نعت) for وُجُوهٌ ('faces'), like نَاضِرَةٌ ('radiant') in verse 22. The ḍammah shows the nominative case (رفع)."
       }
     },
     {
