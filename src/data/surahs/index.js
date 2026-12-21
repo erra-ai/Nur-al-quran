@@ -44,6 +44,7 @@ import surah071 from "./071-nuh.js";
 import surah072 from "./072-jinn.js";
 import surah073 from "./073-muzzammil.js";
 import surah076 from "./076-insan.js";
+import surah074 from "./074-muddaththir.js";
 
 export const surahs = [
   surah001,
@@ -53,6 +54,7 @@ export const surahs = [
   surah071,
   surah072,
   surah073,
+  surah074,
   surah075,
   surah076,
   surah002,
