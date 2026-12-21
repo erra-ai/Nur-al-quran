@@ -212,6 +212,39 @@ export const ITANI_TEEN_TRANSLATIONS = Object.freeze({
       "My Lord, forgive me, my parents, everyone who enters my home as a believer, and all believing men and women — and don't let the wrongdoers become anything but completely ruined.\""
     ]
   },
+  "72": {
+    "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
+    "ayahs": [
+      "Say, \"It has been revealed to me, that a group of jinn listened carefully, and then said, 'We have heard an amazing Quran.",
+      "It guides to the right way, so we believed in it, and we will never worship anyone besides our Lord.",
+      "And we know that our Lord is far above having a wife or a child.",
+      "And we know that the foolish one among us used to say terrible lies about Allah.",
+      "And we thought that humans and jinn would never dare to speak lies about Allah.",
+      "And some humans used to ask protection from some jinn, but that only made them more afraid and troubled.",
+      "And they thought, just as you thought, that Allah would never raise anyone.",
+      "And we tried to reach the sky, but we found it filled with strong guards and blazing flames.",
+      "Before, we used to sit there quietly, listening. But now, whoever tries to listen, finds a fiery flame waiting for him.",
+      "And we don't know if something bad is planned for those on earth, or if their Lord wants to guide them to something good.",
+      "And among us are those who are good, and others who aren't — we follow different paths.",
+      "And we know we can never escape from Allah on earth, nor can we run away from Him.",
+      "And when we heard the guidance, we believed in it. Whoever believes in his Lord, doesn't have to fear being treated unfairly or harmed.",
+      "And among us are those who submit to Allah, and others who are unjust. Those who submit — they have chosen the right way.",
+      "But the unjust — they will be fuel for Hellfire.\"",
+      "And if they had stayed firmly on the right path, We would have given them plenty of water to drink.",
+      "To test them through it. But whoever turns away from remembering his Lord, He will lead him into a painful punishment.",
+      "And the places of worship belong to Allah alone, so don't pray to anyone else with Allah.",
+      "And when Allah's servant stood up to pray to Him, they crowded around him, almost overwhelming him.",
+      "Say, \"I only pray to my Lord, and I don't worship anyone else besides Him.\"",
+      "Say, \"I don't have any power to harm you or guide you.\"",
+      "Say, \"No one can protect me from Allah, and I will never find any place to hide from Him.",
+      "My only duty is to deliver Allah's messages clearly.\" And whoever disobeys Allah and His messenger, will have the fire of Hell — they will stay there forever.",
+      "Until, when they finally see what they were promised, they will know who is weakest in helpers, and fewest in number.",
+      "Say, \"I don't know if what you're promised is near, or if my Lord has set a later time for it.",
+      "He alone knows what is hidden, and He doesn't show His hidden knowledge to anyone.",
+      "Except to a messenger He chooses. Then He sends guards in front of him, and behind him.",
+      "To make sure the messengers have delivered their Lord's messages. He surrounds everything they have, and He keeps track of every single thing.\""
+    ]
+  },
   "75": {
     "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
     "ayahs": [
