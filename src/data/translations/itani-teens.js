@@ -315,6 +315,42 @@ export const ITANI_TEEN_TRANSLATIONS = Object.freeze({
       "Isn't the One Who did all this, able to bring the dead back to life?"
     ]
   },
+  "76": {
+    "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
+    "ayahs": [
+      "Hasn't there been a time when the human being was nothing worth mentioning?",
+      "We created the human from a tiny mixed drop, testing him, and gave him hearing and sight.",
+      "We showed him the right path — he may be thankful or ungrateful.",
+      "We have prepared chains, shackles, and blazing fire for those who reject the truth.",
+      "But the good people will drink from cups mixed with cool, refreshing camphor.",
+      "A spring where Allah's servants will drink, making it flow freely wherever they wish.",
+      "They keep their promises, and they fear a day whose harm will spread far and wide.",
+      "And they give food — though they love it themselves — to the poor, the orphan, and the captive.",
+      "Saying, \"We feed you only for Allah's sake; we don't want any reward or thanks from you.",
+      "We fear from our Lord a day of gloom and hardship.\"",
+      "So Allah will protect them from the harm of that day, and grant them brightness and joy.",
+      "And because they were patient, He will reward them with Paradise and silk clothing.",
+      "There they'll relax on soft couches, feeling neither burning sun, nor bitter cold.",
+      "The shade will be close above them, and fruit will hang low, easy to pick.",
+      "Silver dishes and crystal-clear cups will be passed around among them.",
+      "Crystal-clear cups made of silver, perfectly measured.",
+      "They'll be given a drink mixed with ginger.",
+      "From a spring there called Salsabeel.",
+      "Young servants, forever youthful, will move around them — when you see them, you'll think they're scattered pearls.",
+      "Wherever you look there, you'll see blessings and a great kingdom.",
+      "They'll wear fine green silk clothes and rich brocade, adorned with silver bracelets, and their Lord will give them a pure, refreshing drink.",
+      "\"This is your reward, and your efforts have been truly appreciated.\"",
+      "We have sent down the Quran to you, step by step.",
+      "So be patient with your Lord's decision, and don't obey any sinner or disbeliever among them.",
+      "Remember your Lord's name morning and evening.",
+      "And during the night, bow down to Him, and praise Him for a long part of the night.",
+      "These people love the quick pleasures of this world, leaving behind them a heavy day.",
+      "We created them, and made them strong, and if We wish, We can easily replace them with others like them.",
+      "This is a reminder — whoever wishes can take the path toward their Lord.",
+      "But you cannot wish, unless Allah wills it. Allah is truly Knowing and Wise.",
+      "He admits whoever He wills into His mercy, but for those who do wrong, He has prepared a painful punishment."
+    ]
+  },
   "78": {
     "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
     "ayahs": [
