@@ -109,6 +109,22 @@ export const ITANI_TEEN_TRANSLATIONS = Object.freeze({
       "Believers, be helpers of Allah, just as Jesus, son of Mary, said to his disciples, \"Who will help me in Allah's cause?\" The disciples answered, \"We are Allah's helpers.\" Then some of the Children of Israel believed, while others disbelieved. So We supported those who believed against their enemies, and they became the winners."
     ]
   },
+  "62": {
+    "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
+    "ayahs": [
+      "Everything in the heavens and on earth praises Allah — the King, the Pure, the Mighty, the Wise.",
+      "He is the One Who sent to the people who had no Scripture, a messenger from among themselves. He recites Allah's verses to them, purifies their hearts, and teaches them the Book and wisdom — though before this, they were clearly lost.",
+      "And He sent him to others as well, who haven't yet joined them. He is the Mighty, the Wise.",
+      "This is Allah's favor — He gives it to whoever He wills. Allah's favor is truly great.",
+      "Those who were given the Torah, but didn't follow it, are like a donkey carrying books. What a terrible example for people who deny Allah's verses! Allah doesn't guide those who do wrong.",
+      "Say, \"You who follow Judaism, if you really believe you're Allah's special friends, different from other people, then wish for death — if you're telling the truth.\"",
+      "But they'll never wish for death, because of what their own hands have done. Allah knows exactly who does wrong.",
+      "Say, \"The death you're running away from will definitely catch up to you. Then you'll be returned to the One Who knows everything hidden and everything open, and He'll tell you clearly what you've done.\"",
+      "Believers, when the call to prayer is made on Friday, hurry toward remembering Allah, and leave your trade aside. That's better for you — if only you knew.",
+      "Then, when the prayer is finished, spread out into the land, seek Allah's blessings, and remember Allah often, so you may succeed.",
+      "Yet when they see some trade or entertainment, they rush toward it, and they leave you standing. Say, \"What Allah has is far better than any entertainment or trade. Allah is the best provider.\""
+    ]
+  },
   "68": {
     "basmala": "In the name of Allah, the Most Merciful, the Most Kind.",
     "ayahs": [
