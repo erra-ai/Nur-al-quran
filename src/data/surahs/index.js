@@ -49,12 +49,14 @@ import surah077 from "./077-mursalat.js";
 import surah058 from "./058-mujadilah.js";
 import surah059 from "./059-hashr.js";
 import surah060 from "./060-mumtahanah.js";
+import surah061 from "./061-saff.js";
 
 export const surahs = [
   surah001,
   surah058,
   surah059,
   surah060,
+  surah061,
   surah068,
   surah069,
   surah070,
